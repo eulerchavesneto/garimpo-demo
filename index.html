@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Garimpo Contábil — Seu radar de oportunidades</title>
+<meta name="description" content="Uma prévia do Garimpo Contábil com empresas e ocorrências reais da base de outubro de 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@400;500;600;650;700;750;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><meta name="robots" content="noindex,nofollow">
+</head>
+<body>
+<div id="app">
+<aside class="sidebar" id="sidebar">
+<a href="#inicio" class="brand" aria-label="Garimpo Contábil, início"><span class="brand-mark" data-icon="gem"></span><span>garimpo<span class="brand-sub">CONTÁBIL</span></span><span class="brand-dot"></span></a>
+<div class="workspace"><span class="workspace-logo">EC</span><div><strong>Seu escritório</strong><small>Conta de demonstração</small></div><span data-icon="chevrons"></span></div>
+<p class="nav-caption">SEU ESPAÇO</p>
+<nav aria-label="Navegação principal">
+<button class="nav-item active" data-page="home"><span data-icon="grid"></span>Visão geral</button>
+<button class="nav-item" data-page="opportunities"><span data-icon="radar"></span>Oportunidades<span class="nav-new">NOVO</span></button>
+<button class="nav-item" data-page="saved"><span data-icon="bookmark"></span>Salvas<span id="saved-count" class="nav-count">0</span></button>
+<button class="nav-item" data-page="pipeline"><span data-icon="columns"></span>Minha prospecção</button>
+<div class="nav-divider"></div>
+<button class="nav-item" data-page="subscription"><span data-icon="wallet"></span>Minha assinatura</button>
+<button class="nav-item" data-page="sources"><span data-icon="database"></span>Fontes dos dados</button>
+</nav>
+<div class="sidebar-bottom">
+<div class="plan-card"><div class="plan-top"><span class="plan-tag">PLANO PRO</span><span>Demonstração</span></div><div class="credits"><b id="credits">20</b><span>de 20 disponíveis</span></div><div class="progress"><span id="credit-progress"></span></div><p>1 desbloqueio = 1 empresa.<br>Consultar de novo é grátis.</p><button id="plan-button">Ver meu plano <span data-icon="arrow"></span></button></div>
+<button class="support" id="help-button"><span data-icon="help"></span>Precisa de uma mão?<span data-icon="arrow-up"></span></button>
+<div class="sidebar-foot"><span class="online-dot"></span> Dados reais. Novas possibilidades.</div>
+</div>
+</aside>
+<div class="main-shell">
+<header class="topbar"><div class="breadcrumb"><button id="mobile-menu" class="icon-button" aria-label="Abrir menu"><span data-icon="menu"></span></button><span data-icon="home"></span><span class="slash">/</span><span id="page-title">Visão geral</span></div><div class="top-actions"><span class="preview-pill"><i></i>Prévia interativa</span><button id="notifications" class="icon-button" aria-label="Ver informações da base"><span data-icon="bell"></span><i class="notification-dot"></i></button><div class="avatar" title="Conta de demonstração">EC</div></div></header>
+<main id="main" tabindex="-1">
+<section id="dashboard-view">
+<div class="page-heading"><div><div class="eyebrow">MENOS LISTA. MAIS CONTEXTO.</div><h1>Seu radar de oportunidades<span class="heading-dot">.</span></h1><p>Empresas reais. Fatos públicos. Um bom motivo para começar uma conversa.</p></div><button class="button secondary" id="method-button"><span data-icon="info"></span>Como funciona</button></div>
+<div class="hero-grid" id="hero-grid">
+<section class="hero"><div class="hero-content"><span class="hero-eyebrow"><i></i> SEU PRÓXIMO PASSO</span><h2>O dado mostra o sinal.<br>Você abre a conversa.</h2><p>Explore o que mudou nas empresas da sua região<br class="desktop-only"> e descubra onde sua experiência pode fazer diferença.</p><button class="hero-link" id="explore-button">Explorar oportunidades <span data-icon="arrow"></span></button></div><div class="radar-art" aria-hidden="true"><div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div><div class="radar-line"></div><div class="radar-core"><span data-icon="gem"></span></div><span class="signal s1"></span><span class="signal s2"></span><span class="signal s3"></span><span class="radar-label rl1">NOVOS CAMINHOS</span><span class="radar-label rl2">DADOS → CONTEXTO</span></div></section>
+<section class="region-card"><div class="region-top"><span class="small-icon" data-icon="pin"></span><span>Seu território</span><span class="live-label">BASE REAL</span></div><label for="city">Onde você quer prospectar?</label><div class="select-wrap"><select id="city" aria-label="Selecionar cidade"></select><span data-icon="chevron"></span></div><div class="region-count"><b id="region-total">—</b><span>empresas mapeadas no estudo</span></div><div class="region-note"><span data-icon="calendar"></span>Referência: 19 de outubro de 2026</div></section>
+</div>
+<div class="stats-grid" id="stats-grid">
+<div class="stat"><div class="stat-icon mint" data-icon="sprout"></div><div><span>Saíram do MEI</span><strong id="stat-a1">—</strong><small>Possível demanda por contabilidade mensal</small></div><span class="stat-code">A1</span></div>
+<div class="stat"><div class="stat-icon peach" data-icon="switch"></div><div><span>Excluídas do Simples</span><strong id="stat-a6">—</strong><small>Enquadramento para revisar com a empresa</small></div><span class="stat-code">A6</span></div>
+<div class="stat"><div class="stat-icon lavender" data-icon="layers"></div><div><span>Tipos de oportunidade</span><strong id="stat-theses">—</strong><small>Gatilhos encontrados neste município</small></div><span class="stat-code">↗</span></div>
+</div>
+<div class="content-grid"><section class="opportunities-panel" id="opportunities-panel"><div class="section-heading"><div><h2 id="list-title">Encontre sua próxima conversa</h2><p id="sample-description">Um recorte de empresas reais da sua região.</p></div><span class="data-chip"><span data-icon="database"></span>Receita Federal</span></div>
+<div class="list-tabs" role="tablist" aria-label="Lista de oportunidades"><button role="tab" aria-selected="true" class="list-tab active" data-tab="all">Todas as oportunidades <span id="sample-count">0</span></button><button role="tab" aria-selected="false" class="list-tab" data-tab="saved">Salvas</button><button role="tab" aria-selected="false" class="list-tab" data-tab="unlocked">Desbloqueadas</button></div>
+<div class="filters"><label class="search"><span data-icon="search"></span><input id="search" placeholder="Busque por segmento ou atividade" aria-label="Buscar oportunidades"></label><div class="select-wrap filter-select"><span data-icon="filter" class="filter-icon"></span><select id="thesis" aria-label="Filtrar tipo de oportunidade"><option value="all">Todos os gatilhos</option></select><span data-icon="chevron"></span></div><button class="icon-button sort-button" id="sort" title="Alternar ordem por data" aria-label="Alternar ordem por data"><span data-icon="sort"></span></button></div>
+<div class="table-scroll"><table><thead><tr><th>EMPRESA / ATIVIDADE</th><th>O QUE MUDOU</th><th>OCORRÊNCIA</th><th></th></tr></thead><tbody id="rows"></tbody></table></div><div id="empty" class="empty" hidden><span data-icon="search"></span><h3>Nenhuma empresa por aqui ainda</h3><p>Experimente outro gatilho ou salve uma oportunidade para encontrá-la aqui.</p><button class="button secondary" id="clear-filters">Voltar para todas</button></div><div class="table-footer"><span id="pagination-label"></span><div><button id="prev-page" class="icon-button" aria-label="Página anterior"><span data-icon="left"></span></button><span id="page-number"></span><button id="next-page" class="icon-button" aria-label="Próxima página"><span data-icon="right"></span></button></div></div>
+</section><aside class="insights" id="insights"><section class="distribution"><div class="section-heading compact"><div><h2>O que o radar encontrou</h2><p>Principais gatilhos na cidade</p></div><span data-icon="chart"></span></div><div id="distribution-bars"></div><p class="chart-footnote">Uma empresa pode aparecer em mais de um gatilho.</p></section><section class="tip-card"><div class="tip-icon" data-icon="sparkles"></div><span class="eyebrow">UM BOM COMEÇO</span><h3>O fato é público.<br>A conversa é sua.</h3><p>Um gatilho não prova que a empresa precisa trocar de contador. Use o contexto para perguntar, não para presumir.</p><button id="guide-button">Ver um exemplo de abordagem <span data-icon="arrow-up"></span></button></section><div class="source-caption"><span data-icon="shield"></span><div><strong>Saiba de onde vem cada sinal</strong><p>Fonte e data em cada oportunidade.<br>Sem promessa de contratação.</p></div></div></aside></div>
+</section>
+<section id="alternate-view" hidden></section>
+<footer class="main-footer"><span>garimpo <b>contábil</b></span><span>Dados do estudo de out/2026 · Contatos não confirmados ao vivo</span><button id="data-footer">Sobre esta prévia <span data-icon="arrow-up"></span></button></footer>
+</main>
+</div>
+</div>
+<div id="drawer-backdrop" class="drawer-backdrop" hidden></div><aside id="drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden></aside>
+<dialog id="modal"><div id="modal-content"></div></dialog><div id="toast" class="toast" role="status"></div>
+
+<style>
+#gate{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:16px;background:radial-gradient(circle at 20% 10%,#d5ed9333,transparent 40%),var(--paper,#f7f8f4);font-family:'DM Sans',sans-serif;color:var(--ink,#253b33)}
+#gate .card{width:100%;max-width:380px;background:#fff;border:1px solid var(--border,#e6eae3);border-radius:20px;padding:32px 28px;box-shadow:0 20px 60px #173f3518}
+#gate .mark{width:44px;height:44px;border-radius:12px;background:var(--green,#173f35);display:grid;place-items:center;margin-bottom:18px}
+#gate .mark i{width:14px;height:14px;border-radius:50%;background:var(--lime,#d5ed93);box-shadow:0 0 0 6px #d5ed9333}
+#gate h1{font-family:Manrope,sans-serif;font-size:22px;margin:0 0 6px;color:var(--deep,#12382e)}
+#gate p{margin:0 0 20px;color:#6e7c70;font-size:14px;line-height:1.5}
+#gate label{font-size:13px;font-weight:600;display:block;margin-bottom:6px}
+#gate input{width:100%;font:inherit;font-size:15px;padding:12px 14px;border:1px solid var(--border,#e6eae3);border-radius:12px;outline:none}
+#gate input:focus{border-color:var(--green,#173f35);box-shadow:0 0 0 3px #d5ed9366}
+#gate button{margin-top:14px;width:100%;font:inherit;font-weight:650;font-size:15px;padding:12px;border:0;border-radius:12px;background:var(--green,#173f35);color:#fff;cursor:pointer}
+#gate button:disabled{opacity:.6;cursor:wait}
+#gate .err{color:#b3261e;font-size:13px;min-height:18px;margin-top:10px}
+#gate small{display:block;margin-top:14px;color:#8a987b;font-size:12px;line-height:1.45}
+body.locked #app{visibility:hidden}
+</style>
+<div id="gate"><form class="card" id="gate-form" autocomplete="off">
+<div class="mark"><i></i></div>
+<h1>Garimpo Contábil</h1>
+<p>Demonstração privada para contadores convidados. Digite a senha que veio na apresentação.</p>
+<label for="gate-pw">Senha de acesso</label>
+<input id="gate-pw" type="password" required autofocus>
+<button id="gate-btn" type="submit">Entrar</button>
+<div class="err" id="gate-err" role="alert"></div>
+<small>Acesso apenas por convite. Os dados são da base pública da Receita Federal (outubro de 2026).</small>
+</form></div>
+<script>
+(function(){
+document.body.classList.add('locked');
+const u=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function abrir(pw){
+  const e=await fetch('data.enc.json',{cache:'no-store'}).then(r=>r.json());
+  const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
+  const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:u(e.salt),iterations:e.iter,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+  const txt=new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:u(e.iv)},key,u(e.ct)));
+  window.GARIMPO_DATA=JSON.parse(txt);
+  try{sessionStorage.setItem('garimpo-pw',pw)}catch(_){}
+  const s=document.createElement('script');s.src='app.js';
+  s.onload=()=>{document.getElementById('gate').remove();document.body.classList.remove('locked')};
+  document.body.appendChild(s);
+}
+const f=document.getElementById('gate-form'),b=document.getElementById('gate-btn'),er=document.getElementById('gate-err'),i=document.getElementById('gate-pw');
+f.addEventListener('submit',async ev=>{ev.preventDefault();b.disabled=true;b.textContent='Abrindo…';er.textContent='';
+  try{await abrir(i.value.trim())}catch(_){er.textContent='Senha incorreta. Confira na apresentação.';b.disabled=false;b.textContent='Entrar';i.select()}});
+let salvo=null;try{salvo=sessionStorage.getItem('garimpo-pw')}catch(_){}
+if(salvo){abrir(salvo).catch(()=>{try{sessionStorage.removeItem('garimpo-pw')}catch(_){}})}
+})();
+</script>
+</body></html>
